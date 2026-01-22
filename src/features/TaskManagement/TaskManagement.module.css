@@ -1,0 +1,28 @@
+.container {
+  width: 600px;
+  margin: 40px auto;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.inputRow {
+  display: flex;
+  margin-bottom: 16px;
+  margin-top: 20px;
+}
+
+.textInput {
+  margin-right: 20px;
+  padding: 0;
+  height: 40px;
+  width: 80%;
+}
+
+.addButton {
+  margin-top: 0;
+  padding: 0;
+  height: 40px;
+  width: 20%;
+}

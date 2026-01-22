@@ -1,0 +1,16 @@
+.container {
+  width: 400px;
+  padding: 50px;
+  border: 1px solid #ccc;
+}
+
+.container {
+  width: 600px;
+  margin: 40px auto;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}

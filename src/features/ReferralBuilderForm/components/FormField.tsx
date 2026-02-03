@@ -8,7 +8,11 @@ type FormFieldProps = {
   error?: string;
 };
 
-const FormField: React.FC<FormFieldProps> = ({ label, input, error }) => {
+export const FormField: React.FC<FormFieldProps> = ({
+  label,
+  input,
+  error,
+}) => {
   return (
     <div style={{ marginBottom: "16px" }}>
       <Label htmlFor={label} text={label} />
@@ -17,5 +21,3 @@ const FormField: React.FC<FormFieldProps> = ({ label, input, error }) => {
     </div>
   );
 };
-
-export default FormField;

@@ -1,11 +1,4 @@
 .container {
-  margin: 40px auto;
-  max-width: 800px;
-}
-
-.ctasContainer {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }

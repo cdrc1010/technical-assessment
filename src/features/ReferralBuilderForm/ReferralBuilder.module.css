@@ -1,0 +1,21 @@
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.referralContainer {
+  padding: 2rem;
+}
+
+.twoColumnGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.buttonContainer {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+}
